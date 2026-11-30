@@ -1,0 +1,83 @@
+/*
+  Style Sheet: style.css
+  Description: This file contains the styles for the HTML webpage.
+*/
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  min-height: 100vh;
+  padding: 30px 15px;
+}
+
+
+h1,h2,h3{
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #2c3e50;
+}
+
+.app-container{
+  max-height: 600px;
+  margin: 0 auto;
+  /* padding: 15px; */
+}
+/* Style the app container and center it on the page */
+
+.app-title{
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: orange;
+}
+.app-subtitle{
+  /* text-align: center; */
+  font-size: 16px;
+  color: orange;
+}
+
+.app-header{
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.main-card{
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+.task-form-container, .task-container{
+  padding: 25px;
+  border: 1px solid #ddd;
+  background: linear-gradient(to left, #d3b972, rgb(163, 206, 8));
+}
+.app-footer{
+ text-align: center;
+ margin-top: 25px;
+ color: #7a7a7a;
+ font-size: 14px;
+}
+
+.section-title {
+ color: white;
+ margin-bottom: 15px;
+ font-size: 20px;
+}
+
+.tasks-container {
+ padding: 20px;
+}
+
+
+.tasks-container .section-title {
+ color: #2c3e50;
+}
+/* Style the footer with centered text and subtle appearance */
