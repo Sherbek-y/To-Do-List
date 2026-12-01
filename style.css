@@ -1,8 +1,8 @@
-/*
+/* 
   Style Sheet: style.css
   Description: This file contains the styles for the HTML webpage.
 */
-*{
+/* *{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -16,34 +16,107 @@ body{
   min-height: 100vh;
   padding: 30px 15px;
 }
-
-
+.form-group{
+  margin: 15px 0;
+}
+input{
+  padding: 3px; */
+  /* border: 1px outset rgb(18, 68, 24); */
+  /* border: none;
+  border-radius: 8px;
+  
+}
+input:focus{
+    border: 1px double rgb(90, 90, 240);
+    outline: none;
+    box-shadow: 3px -3px 10px white;
+}
+label{
+  color: rgb(255, 255, 255);
+}
+#task-priority:focus{
+  border: 1px double rgb(90, 90, 240);
+    outline: none;
+    box-shadow: 3px -3px 10px white;
+}
+#task-priority{
+  padding: 3px; */
+  /* border: 1px outset rgb(18, 68, 24); */
+  /* border: none;
+  border-radius: 8px;
+}
 h1,h2,h3{
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   color: #2c3e50;
 }
+.form-actions button{
+  background-color: rgb(54, 168, 1);
+  padding: 5px 5px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+}
+.filter-btn{
+  padding: 3px 7px;
+  background-color: rgb(79, 79, 255);
+  color: white;
+  border: 1px;
+  border-radius: 8px;
+}
+.filter-btn:focus{
+  background-color: rgb(178, 178, 248);
+  color: rgb(255, 255, 255);
+}
+.form-actions button:hover{
+  background-color: rgb(1, 100, 1);
+}
+.form-actions button:focus{
+  background-color: rgb(1, 177, 1);
+} */
 
-.app-container{
+/* Style the primary button with appropriate colors and hover effects */
+/* .tasks-summary p{
+  font-size: 20px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.tasks-summary button{
+padding: 5px;
+background-color: rgb(2, 130, 139);
+border: none;
+border-radius: 8px;
+color: white;
+}
+.tasks-summary button:focus{
+  background-color: #5f5f5f;
+}
+.error-message{
+  border: 1px solid red;
+  padding: 20px;
+  margin-top: 5px;
+  font-size: 14px;
+  display: block;
+} */
+/* .app-container{
   max-height: 600px;
   margin: 0 auto;
   /* padding: 15px; */
-}
+/* } */ */
 /* Style the app container and center it on the page */
 
-.app-title{
+/* .app-title{
   text-align: center;
   font-size: 32px;
   font-weight: 700;
   margin-bottom: 5px;
   color: orange;
-}
-.app-subtitle{
+} */
+/* .app-subtitle{ */
   /* text-align: center; */
-  font-size: 16px;
+  /* font-size: 16px;
   color: orange;
-}
+} */
 
-.app-header{
+/* .app-header{
   text-align: center;
   margin-bottom: 25px;
 }
@@ -79,5 +152,226 @@ h1,h2,h3{
 
 .tasks-container .section-title {
  color: #2c3e50;
-}
+} */
 /* Style the footer with centered text and subtle appearance */
+
+
+
+
+
+/* 
+ * TaskMaster Stylesheet
+ * Basic styles for the TaskMaster to-do list application
+ */
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   }
+   
+   body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f0f2f5;
+    min-height: 100vh;
+    padding: 30px 15px;
+   }
+   
+   /* Typography */
+   h1, h2, h3 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #2c3e50;
+   }
+   
+   /* App Container */
+   .app-container {
+    max-width: 600px;
+    margin: 0 auto;
+   }
+   
+   /* Header */
+   .app-header {
+    text-align: center;
+    margin-bottom: 25px;
+   }
+   
+   .app-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #3a56e4;
+    margin-bottom: 5px;
+   }
+   
+   .app-subtitle {
+    color: #7286d3;
+    font-size: 16px;
+   }
+   
+   /* Main Card */
+   .main-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+   }
+   
+   /* Form Section */
+   .task-form-container {
+    padding: 25px;
+    background: linear-gradient(to right, #7286d3, #8ea7e9);
+   }
+   
+   .section-title {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 20px;
+   }
+   
+   /* Form Elements */
+   .form-group {
+    margin-bottom: 15px;
+   }
+   
+   .form-group label {
+    display: block;
+    color: white;
+    margin-bottom: 5px;
+    font-weight: 500;
+   }
+   
+   #task-input, #task-priority, #task-date {
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+   }
+   
+   #task-input:focus, #task-priority:focus, #task-date:focus {
+    outline: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+   }
+   
+   .error {
+    color: #fff;
+    background-color: rgba(220, 53, 69, 0.8);
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin-top: 5px;
+    font-size: 14px;
+    display: block;
+   }
+   
+   .form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+   }
+   
+   /* Button Styles */
+   button[type="submit"] {
+    background-color: #3a56e4;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+   }
+   
+   button[type="submit"]:hover {
+    background-color: #2a46d4;
+   }
+   
+   /* Tasks Section */
+   .tasks-container {
+    padding: 20px 25px;
+   }
+   
+   .tasks-container .section-title {
+    color: #2c3e50;
+   }
+   
+   .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+   }
+   
+   /* Filter Buttons */
+   nav {
+    display: flex;
+    gap: 12px;
+   }
+   
+   .filter-btn {
+    background: none;
+    border: none;
+    color: #7a7a7a;
+    font-size: 15px;
+    cursor: pointer;
+    padding: 5px 3px;
+   }
+   
+   .filter-btn.active {
+    color: #3a56e4;
+    font-weight: 500;
+   }
+   
+   .filter-btn:hover {
+    color: #2a46d4;
+   }
+   
+   /* Task List */
+   #task-list {
+    list-style-type: none;
+    margin-bottom: 20px;
+   }
+   
+   /* Empty state to be replaced with actual tasks */
+   #task-list:empty::before {
+    content: "No tasks yet. Add a task to get started!";
+    display: block;
+    text-align: center;
+    color: #7a7a7a;
+    padding: 30px 0;
+   }
+   
+   /* Task Summary */
+   .tasks-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0 5px 0;
+    border-top: 1px solid #eee;
+    font-size: 14px;
+    color: #7a7a7a;
+   }
+   
+   #clear-completed-btn {
+    background: none;
+    border: none;
+    color: #3a56e4;
+    cursor: pointer;
+    font-size: 14px;
+   }
+   
+   #clear-completed-btn:hover {
+    text-decoration: underline;
+   }
+   
+   /* Footer */
+   .app-footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #7a7a7a;
+    font-size: 14px;
+   }
